@@ -1,0 +1,2 @@
+Programul acesta poate servi ca exemplu de cum se foloseste SensitiveDetector class fara sa fie nevoie de SteppingAction, ci facand un volum logic drept detector sensibil si accesand step-urile din detectorul sensibil definit in MyDetectorConstruction::ConstructSDandField() din MySensitiveDetector::ProcessHits() din fisierul detector.cc.
+In MySensitiveDetector::ProcessHits() se pot extrage ce informatii se doresc la step-urile in detectorul sensibil si se pot umple si histograme/ntuples. 
