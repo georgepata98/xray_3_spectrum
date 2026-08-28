@@ -1,2 +1,4 @@
 Programul acesta poate servi ca exemplu de cum se foloseste SensitiveDetector class fara sa fie nevoie de SteppingAction, ci facand un volum logic drept detector sensibil si accesand step-urile din detectorul sensibil definit in MyDetectorConstruction::ConstructSDandField() din MySensitiveDetector::ProcessHits() din fisierul detector.cc.
 In MySensitiveDetector::ProcessHits() se pot extrage ce informatii se doresc la step-urile in detectorul sensibil si se pot umple si histograme/ntuples. 
+
+Un exemplu mai bun de spectru este programul collimated_vs_uncollimated (in care am testat cum se modifica spectrul fotonilor care ajung la o tinta subtire din aer in functie de existenta sau nu a unui colimator).
